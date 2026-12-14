@@ -1,0 +1,7 @@
+{
+  "installCommand": "echo 'Static HTML site - no npm install required'",
+  "buildCommand": "echo 'Static HTML site - no build required'",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
