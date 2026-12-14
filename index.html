@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AKA ELEC — Électricité Générale | حلول كهربائية متكاملة</title>
+    <meta
+      name="description"
+      content="AKA ELEC متخصصة في أشغال الكهرباء العامة، المنزل الذكي، كاميرات المراقبة، أنظمة الإنذار والحريق، الأبواب الأوتوماتيكية والصيانة 24/24 - 7/7."
+    />
+    <meta
+      name="keywords"
+      content="AKA ELEC, électricité générale, domotique, vidéosurveillance, alarme incendie, portes automatiques, كهرباء عامة, المنزل الذكي, كاميرات المراقبة"
+    />
+    <meta property="og:title" content="AKA ELEC — Électricité Générale" />
+    <meta
+      property="og:description"
+      content="Installation, rénovation et maintenance électrique, domotique, vidéosurveillance, alarmes incendie et portes automatiques. Service 24h/24 - 7j/7."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/hero-tech.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#061C42" />
+
+    <link rel="icon" type="image/webp" href="./assets/logo-icon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Section 01: Header (Logo Left, Language + Menu Right in both AR & FR) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner" dir="ltr">
+        <a href="#hero" class="brand-lockup" aria-label="AKA ELEC">
+          <img
+            src="./assets/logo-icon.webp"
+            alt="AKA ELEC Logo"
+            class="brand-logo"
+            width="38"
+            height="34"
+            referrerpolicy="no-referrer"
+          />
+          <div class="brand-text">
+            <span class="brand-name">
+              <strong class="brand-aka">AKA</strong>
+              <strong class="brand-elec">ELEC</strong>
+            </span>
+            <span class="brand-tagline">Électricité Générale</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigation principale">
+          <a href="#hero" class="nav-link" data-i18n="nav_home">الرئيسية</a>
+          <a href="#about" class="nav-link" data-i18n="nav_about">من نحن</a>
+          <a href="#services" class="nav-link" data-i18n="nav_services">خدماتنا</a>
+          <a href="#projects" class="nav-link" data-i18n="nav_projects">أعمالنا</a>
+          <a href="#quote" class="nav-link" data-i18n="nav_contact">اتصل بنا</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="fr"
+              aria-pressed="false"
+            >
+              FR
+            </button>
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang="ar"
+              aria-pressed="true"
+            >
+              AR
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+            data-i18n-aria="menu_open"
+            aria-label="فتح القائمة"
+          >
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile slide-down drawer -->
+      <nav class="mobile-nav" id="mobileNav" aria-label="Menu mobile" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#hero" class="mobile-nav-link" data-i18n="nav_home">الرئيسية</a>
+          <a href="#about" class="mobile-nav-link" data-i18n="nav_about">من نحن</a>
+          <a href="#services" class="mobile-nav-link" data-i18n="nav_services">خدماتنا</a>
+          <a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">أعمالنا</a>
+          <a href="#quote" class="mobile-nav-link" data-i18n="nav_contact">اتصل بنا</a>
+          <a
+            href="https://www.facebook.com/share/1HQHYyiiU2/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-nav-link"
+            data-i18n="nav_facebook"
+          >صفحتنا على فيسبوك</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 02: Hero (Text Left, Immersive Electrician Right, WhatsApp Left / Quote Right) -->
+      <section class="hero-section" id="hero">
+        <!-- Immersive right-side electrician integrated into dark-blue hero -->
+        <div class="hero-backdrop-media" aria-hidden="true">
+          <img
+            src="./assets/hero-tech.webp"
+            alt="تقني AKA ELEC يعمل على لوحة توزيع كهربائية"
+            class="hero-photo"
+            width="1200"
+            height="900"
+            fetchpriority="high"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <!-- Subtle electric-blue curved light streaks -->
+        <svg
+          class="hero-streaks"
+          viewBox="0 0 800 420"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="streakGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#008CFF" stop-opacity="0" />
+              <stop offset="50%" stop-color="#00B2FF" stop-opacity="0.55" />
+              <stop offset="100%" stop-color="#0055FF" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="streakGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0055FF" stop-opacity="0" />
+              <stop offset="55%" stop-color="#38BDFF" stop-opacity="0.4" />
+              <stop offset="100%" stop-color="#008CFF" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M-30,360 C180,290 420,390 830,275"
+            fill="none"
+            stroke="url(#streakGrad1)"
+            stroke-width="2.5"
+          />
+          <path
+            d="M-20,395 C230,335 490,415 840,320"
+            fill="none"
+            stroke="url(#streakGrad2)"
+            stroke-width="1.8"
+          />
+        </svg>
+
+        <div class="container hero-container" dir="ltr">
+          <div class="hero-content-wrap">
+            <div class="hero-text-block" dir="auto">
+              <h1 class="hero-title">
+                <span class="hero-line" data-i18n="hero_title_1">حلول كهربائية</span>
+                <span class="hero-line hero-highlight" data-i18n="hero_title_2">متكاملة وآمنة</span>
+                <span class="hero-line" data-i18n="hero_title_3">لمشاريعكم</span>
+              </h1>
+
+              <p class="hero-desc" data-i18n="hero_desc">
+                تركيب، تجديد وصيانة التجهيزات الكهربائية للمنازل والمحلات والمباني.
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-benefits">
+            <div class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <span class="benefit-label" data-i18n="benefit_1">أمان عالي</span>
+            </div>
+
+            <div class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+              </span>
+              <span class="benefit-label" data-i18n="benefit_2">جودة مضمونة</span>
+            </div>
+
+            <div class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </span>
+              <span class="benefit-label" data-i18n="benefit_3">تنفيذ احترافي</span>
+            </div>
+          </div>
+
+          <!-- WhatsApp on Left, Quote button on Right -->
+          <div class="hero-ctas" dir="ltr">
+            <a
+              href="https://wa.me/212600190204"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+              id="heroWhatsappBtn"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/>
+              </svg>
+              <span data-i18n="cta_whatsapp">تواصل عبر واتساب</span>
+            </a>
+
+            <a href="#quote" class="btn btn-white-outline">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span data-i18n="cta_quote">اطلب عرض سعر</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: About Us (Villa Image Left with diagonal clip-path, Text Right) -->
+      <section class="about-section" id="about">
+        <div class="about-grid" dir="ltr">
+          <div class="about-media">
+            <img
+              src="./assets/about-villa.webp"
+              alt="فيلا حديثة مجهزة بالإضاءة والأنظمة الكهربائية من AKA ELEC"
+              class="about-villa-img"
+              width="640"
+              height="480"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+
+          <div class="about-content" dir="auto">
+            <div class="section-heading-row">
+              <span class="title-rule" aria-hidden="true"></span>
+              <h2 class="section-title-right" data-i18n="about_title">من نحن؟</h2>
+            </div>
+            <p class="about-text" data-i18n="about_p1">
+              AKA ELEC متخصصة في أشغال الكهرباء العامة، التركيب والصيانة، والمنزل الذكي وكاميرات المراقبة والإنذار والأبواب الأوتوماتيكية.
+            </p>
+            <p class="about-text about-text-strong" data-i18n="about_p2">
+              خدمات احترافية بجودة عالية وإتقان وأثمنة مناسبة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 04: Our Services (3-col x 2-row compact mobile grid) -->
+      <section class="services-section" id="services">
+        <div class="container">
+          <div class="section-header-center">
+            <div class="decorated-title">
+              <span class="line-accent" aria-hidden="true"></span>
+              <h2 class="section-title" data-i18n="services_title">خدماتنا</h2>
+              <span class="line-accent" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle" data-i18n="services_subtitle">
+              مجموعة متكاملة من الخدمات في مجال الكهرباء والأنظمة الذكية.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/service-electrical.webp"
+                  alt="الكهرباء العامة"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_1_title">الكهرباء العامة</h3>
+                <p class="service-desc" data-i18n="srv_1_desc">
+                  تركيب، تجديد وإصلاح الشبكات الكهربائية
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/service-smarthome.webp"
+                  alt="المنزل الذكي"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5 12 3l9 7.5"></path>
+                  <path d="M5 9.5V20h14V9.5"></path>
+                  <path d="M9.5 15a3.5 3.5 0 0 1 5 0"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_2_title">المنزل الذكي</h3>
+                <p class="service-desc" data-i18n="srv_2_desc">
+                  أتمتة وتجهيز المنازل بالتحكم الذكي
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/srv-fire.webp"
+                  alt="أنظمة الإنذار والحريق"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_3_title">أنظمة الإنذار والحريق</h3>
+                <p class="service-desc" data-i18n="srv_3_desc">
+                  تركيب أجهزة الإنذار وكشف الحرائق
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/srv-door.webp"
+                  alt="الأبواب الأوتوماتيكية"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_4_title">الأبواب الأوتوماتيكية</h3>
+                <p class="service-desc" data-i18n="srv_4_desc">
+                  تركيب الأبواب الآلية والتحكم في الدخول
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/srv-cctv.webp"
+                  alt="كاميرات المراقبة"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 7l-7 5 7 5V7z"></path>
+                  <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_5_title">كاميرات المراقبة</h3>
+                <p class="service-desc" data-i18n="srv_5_desc">
+                  تركيب كاميرات مراقبة بجودة عالية
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-img-box">
+                <img
+                  src="./assets/srv-maintenance.webp"
+                  alt="الصيانة وإصلاح الأعطال"
+                  width="400"
+                  height="250"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div class="service-body">
+                <h3 class="service-title" data-i18n="srv_6_title">الصيانة وإصلاح الأعطال</h3>
+                <p class="service-desc" data-i18n="srv_6_desc">
+                  صيانة دورية وإصلاح الأعطال بسرعة
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 05: Areas of Intervention -->
+      <section class="sectors-section" id="sectors">
+        <div class="container">
+          <div class="section-header-center">
+            <div class="decorated-title">
+              <span class="line-accent" aria-hidden="true"></span>
+              <h2 class="section-title" data-i18n="sectors_title">مجالات التدخل</h2>
+              <span class="line-accent" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle" data-i18n="sectors_subtitle">
+              نخدم مختلف أنواع المشاريع باحترافية وجودة عالية
+            </p>
+          </div>
+
+          <div class="sectors-grid">
+            <article class="sector-card">
+              <div class="sector-img-box">
+                <img
+                  src="./assets/about-villa.webp"
+                  alt="المشاريع السكنية"
+                  width="400"
+                  height="220"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5 12 3l9 7.5"></path>
+                  <path d="M5 9.5V20h14V9.5"></path>
+                </svg>
+              </div>
+              <div class="sector-body">
+                <h3 class="sector-title" data-i18n="sec_1_title">المشاريع السكنية</h3>
+                <p class="sector-desc" data-i18n="sec_1_desc">
+                  حلول كهربائية وآمنة للمنازل والفلل
+                </p>
+              </div>
+            </article>
+
+            <article class="sector-card">
+              <div class="sector-img-box">
+                <img
+                  src="./assets/sec-commercial.webp"
+                  alt="المباني التجارية"
+                  width="400"
+                  height="220"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                  <path d="M9 22v-4h6v4"></path>
+                  <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"></path>
+                </svg>
+              </div>
+              <div class="sector-body">
+                <h3 class="sector-title" data-i18n="sec_2_title">المباني التجارية</h3>
+                <p class="sector-desc" data-i18n="sec_2_desc">
+                  تجهيز المحلات والمكاتب والفضاءات المهنية
+                </p>
+              </div>
+            </article>
+
+            <article class="sector-card">
+              <div class="sector-img-box">
+                <img
+                  src="./assets/sec-industrial.webp"
+                  alt="المشاريع الصناعية"
+                  width="400"
+                  height="220"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                </svg>
+              </div>
+              <div class="sector-body">
+                <h3 class="sector-title" data-i18n="sec_3_title">المشاريع الصناعية</h3>
+                <p class="sector-desc" data-i18n="sec_3_desc">
+                  تركيبات كهربائية للمصانع والمستودعات
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 06: Our Work Carousel -->
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-header-center">
+            <div class="decorated-title">
+              <span class="line-accent" aria-hidden="true"></span>
+              <h2 class="section-title" data-i18n="projects_title">من أعمالنا</h2>
+              <span class="line-accent" aria-hidden="true"></span>
+            </div>
+            <p class="section-subtitle" data-i18n="projects_subtitle">
+              نماذج من مشاريعنا المنجزة
+            </p>
+          </div>
+
+          <div class="carousel-wrapper">
+            <button
+              type="button"
+              class="carousel-arrow carousel-prev"
+              id="carouselPrev"
+              data-i18n-aria="carousel_prev"
+              aria-label="المشروع السابق"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-viewport" id="carouselViewport">
+              <div class="carousel-track" id="carouselTrack">
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/project-lighting.webp"
+                    alt="إضاءة داخلية عصرية بتقنية LED"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_1">إضاءة داخلية</figcaption>
+                </figure>
+
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/service-electrical.webp"
+                    alt="لوحات التوزيع الكهربائية"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_2">لوحات التوزيع</figcaption>
+                </figure>
+
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/srv-cctv.webp"
+                    alt="كاميرات المراقبة"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_3">كاميرات المراقبة</figcaption>
+                </figure>
+
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/srv-door.webp"
+                    alt="الأبواب الأوتوماتيكية"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_4">الأبواب الأوتوماتيكية</figcaption>
+                </figure>
+
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/service-smarthome.webp"
+                    alt="تجهيزات المنزل الذكي"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_5">المنزل الذكي</figcaption>
+                </figure>
+
+                <figure class="carousel-slide">
+                  <img
+                    src="./assets/about-villa.webp"
+                    alt="تجهيزات كهربائية متكاملة"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <figcaption class="slide-caption" data-i18n="proj_6">تركيبات كهربائية</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="carousel-arrow carousel-next"
+              id="carouselNext"
+              data-i18n-aria="carousel_next"
+              aria-label="المشروع التالي"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Project slides"></div>
+        </div>
+      </section>
+
+      <!-- Section 07: Why Choose AKA ELEC (Single compact light-blue horizontal bar with 4 columns + dividers) -->
+      <section class="why-section" id="why-us">
+        <div class="container">
+          <div class="section-header-center">
+            <div class="decorated-title">
+              <span class="line-accent" aria-hidden="true"></span>
+              <h2 class="section-title" data-i18n="why_title">لماذا تختار AKA ELEC؟</h2>
+              <span class="line-accent" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="why-bar">
+            <div class="why-col">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <p class="why-label" data-i18n="why_1">الجودة والإتقان</p>
+            </div>
+
+            <div class="why-col">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <p class="why-label" data-i18n="why_2">أثمنة مناسبة</p>
+            </div>
+
+            <div class="why-col">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <polyline points="16 11 18 13 22 9"></polyline>
+                </svg>
+              </div>
+              <p class="why-label" data-i18n="why_3">خدمة احترافية</p>
+            </div>
+
+            <div class="why-col">
+              <div class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                </svg>
+              </div>
+              <p class="why-label" data-i18n="why_4">المتابعة بعد التركيب</p>
+            </div>
+          </div>
+
+          <div class="availability-bar">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span data-i18n="why_availability">خدمة 24/24 — 7/7</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 08: Request a Free Quote (Smiling Technician Cutout Left, Form Right) -->
+      <section class="quote-section" id="quote">
+        <div class="container">
+          <div class="quote-banner" dir="ltr">
+            <div class="quote-photo-col">
+              <img
+                src="./assets/quote-tech-cutout.webp"
+                alt="تقني AKA ELEC مستعد للإجابة عن استفساراتكم"
+                class="quote-tech-img"
+                width="306"
+                height="404"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+
+            <div class="quote-form-col" dir="auto">
+              <h2 class="quote-title" data-i18n="quote_title">اطلب عرض سعر مجاني</h2>
+              <p class="quote-subtitle" data-i18n="quote_subtitle">
+                شاركنا تفاصيل مشروعك وسنتواصل معك في أقرب وقت
+              </p>
+
+              <form id="quoteForm" class="quote-form" novalidate>
+                <div class="form-field">
+                  <span class="field-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </span>
+                  <input
+                    type="text"
+                    id="clientName"
+                    name="name"
+                    required
+                    autocomplete="name"
+                    data-i18n-placeholder="field_name"
+                    placeholder="الاسم الكامل"
+                    aria-label="الاسم الكامل"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <span class="field-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <input
+                    type="tel"
+                    id="clientPhone"
+                    name="phone"
+                    required
+                    autocomplete="tel"
+                    inputmode="tel"
+                    data-i18n-placeholder="field_phone"
+                    placeholder="رقم الهاتف"
+                    aria-label="رقم الهاتف"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <span class="field-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                      <polyline points="2 17 12 22 22 17"></polyline>
+                      <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                  </span>
+                  <select id="serviceType" name="service" required aria-label="نوع الخدمة">
+                    <option value="" disabled selected data-i18n="field_service_placeholder">نوع الخدمة</option>
+                    <option value="الكهرباء العامة" data-i18n="opt_electrical">الكهرباء العامة</option>
+                    <option value="المنزل الذكي" data-i18n="opt_smarthome">المنزل الذكي</option>
+                    <option value="أنظمة الإنذار والحريق" data-i18n="opt_fire">أنظمة الإنذار والحريق</option>
+                    <option value="الأبواب الأوتوماتيكية" data-i18n="opt_door">الأبواب الأوتوماتيكية</option>
+                    <option value="كاميرات المراقبة" data-i18n="opt_cctv">كاميرات المراقبة</option>
+                    <option value="الصيانة وإصلاح الأعطال" data-i18n="opt_maintenance">الصيانة وإصلاح الأعطال</option>
+                  </select>
+                </div>
+
+                <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+
+                <button type="submit" class="btn-submit">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                  <span data-i18n="btn_submit">إرسال الطلب عبر واتساب</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section 09: Footer (Logo Left, Contact Horizontal Center, Social Icons Right) -->
+    <footer class="site-footer">
+      <div class="container footer-inner" dir="ltr">
+        <div class="footer-brand">
+          <img
+            src="./assets/logo-icon-white.webp"
+            alt="AKA ELEC"
+            class="footer-logo"
+            width="30"
+            height="27"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="footer-brand-text">
+            <span class="footer-name">AKA ELEC</span>
+            <span class="footer-tagline">Électricité Générale</span>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <span class="footer-meta-item">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Ismail Myi</span>
+          </span>
+
+          <a href="tel:+212600190204" class="footer-meta-item footer-link">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>0600190204</span>
+          </a>
+
+          <span class="footer-meta-item">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>24h/24 – 7j/7</span>
+          </span>
+        </div>
+
+        <div class="footer-social">
+          <a
+            href="https://wa.me/212600190204"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn social-whatsapp"
+            id="footerWhatsappBtn"
+            aria-label="WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1HQHYyiiU2/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn social-facebook"
+            aria-label="Facebook"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="copyright" data-i18n="copyright">© 2026 AKA ELEC — جميع الحقوق محفوظة</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

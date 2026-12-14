@@ -1,0 +1,6 @@
+{
+  "name": "AKA ELEC — Électricité Générale",
+  "description": "AKA ELEC — Solutions électriques complètes, domotique, vidéosurveillance, sécurité incendie, portes automatiques et maintenance 24h/24 - 7j/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
