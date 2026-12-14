@@ -227,8 +227,10 @@ function applyLanguage(lang) {
   const waHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(dict.default_wa_msg)}`;
   const heroWa = document.getElementById('heroWhatsappBtn');
   const footerWa = document.getElementById('footerWhatsappBtn');
+  const floatingWa = document.getElementById('floatingWhatsappBtn');
   if (heroWa) heroWa.href = waHref;
   if (footerWa) footerWa.href = waHref;
+  if (floatingWa) floatingWa.href = waHref;
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     const isActive = btn.dataset.lang === currentLang;

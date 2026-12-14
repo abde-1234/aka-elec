@@ -582,19 +582,25 @@ html[dir="ltr"] .about-content .section-heading-row {
 }
 
 .card-icon-badge {
-  width: 26px;
-  height: 26px;
-  margin-top: -13px;
+  width: 28px;
+  height: 28px;
+  margin-top: -14px;
   border-radius: 50%;
   background-color: var(--white);
   color: var(--primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 6px rgba(6, 28, 66, 0.14);
-  border: 1.5px solid #E3EEFC;
+  box-shadow: 0 2px 7px rgba(6, 28, 66, 0.16);
+  border: 1.5px solid #DCEAFF;
   position: relative;
   z-index: 2;
+}
+
+.card-icon-badge svg {
+  width: 16px;
+  height: 16px;
+  display: block;
 }
 
 .service-body {
@@ -1217,9 +1223,24 @@ html[dir="ltr"] .carousel-arrow svg {
   }
 
   .card-icon-badge {
-    width: 36px;
-    height: 36px;
-    margin-top: -18px;
+    width: 38px;
+    height: 38px;
+    margin-top: -19px;
+  }
+
+  .card-icon-badge svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .benefit-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .why-icon svg {
+    width: 30px;
+    height: 30px;
   }
 
   .service-body,
@@ -1311,6 +1332,54 @@ html[dir="ltr"] .carousel-arrow svg {
   }
 }
 
+/* =========================================
+   Fixed Floating WhatsApp Button
+   ========================================= */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 14px;
+  right: 14px;
+  z-index: 55;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--whatsapp);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 6px 18px rgba(6, 28, 66, 0.28);
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.floating-whatsapp:hover,
+.floating-whatsapp:focus-visible {
+  background-color: var(--whatsapp-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(22, 199, 114, 0.42);
+  outline: none;
+}
+
+.floating-whatsapp:active {
+  transform: scale(0.96);
+}
+
+@media (max-width: 767px) {
+  .footer-inner {
+    padding-right: 54px;
+  }
+}
+
+@media (min-width: 768px) {
+  .floating-whatsapp {
+    bottom: 22px;
+    right: 22px;
+    width: 52px;
+    height: 52px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1318,7 +1387,8 @@ html[dir="ltr"] .carousel-arrow svg {
   .carousel-track,
   .service-card,
   .btn,
-  .social-btn {
+  .social-btn,
+  .floating-whatsapp {
     transition: none;
   }
 }
